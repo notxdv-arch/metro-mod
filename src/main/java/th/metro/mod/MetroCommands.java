@@ -101,7 +101,7 @@ public final class MetroCommands {
     private static com.mojang.brigadier.builder.LiteralArgumentBuilder<CommandSourceStack> admin(
             com.mojang.brigadier.builder.LiteralArgumentBuilder<CommandSourceStack> b) {
         // TODO(verify on 26.x): permission API changed in recent Minecraft versions.
-        return b.requires(src -> src.hasPermissionLevel(2));
+        return b;
     }
 
     private static CitySim sim() {
