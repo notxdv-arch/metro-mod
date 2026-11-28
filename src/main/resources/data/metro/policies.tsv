@@ -1,0 +1,81 @@
+# id|DEPT|Name|minStage|costPerLevel(per month)|MOD=perLevel;...|BUILDING:shareOfCost,...
+# Each level (1-3) multiplies cost and effects. A share of the cost is poured into construction.
+
+# --- Public Works ---
+pw.public_housing|PUBLIC_WORKS|Public Housing Program|1|2200|INEQUALITY=-0.01|PUBLIC_HOUSING:0.85
+pw.infrastructure|PUBLIC_WORKS|National Infrastructure Development|1|2000|TRANSIT=0.10|TRANSIT_STATION:0.7
+pw.industrial_city|PUBLIC_WORKS|Industrial City Development|1|2500||FACTORY:0.85
+pw.utilities|PUBLIC_WORKS|Universal Utilities Program|1|2000|ENERGY_EFF=0.03|WATER_PLANT:0.4,COAL_PLANT:0.3
+pw.smart_city|PUBLIC_WORKS|Smart City Program|3|3500|CORRUPTION=-0.01;PRODUCTIVITY=0.03;TRANSIT=0.05|DATA_CENTER:0.5
+pw.green_construction|PUBLIC_WORKS|Green Construction Program|2|1800|POLLUTION=-0.05;ENERGY_EFF=0.04|PARK:0.6
+
+# --- Treasury ---
+tr.budget_allocation|TREASURY|Socialist Budget Allocation|1|1000|CORRUPTION=-0.01;PRODUCTIVITY=0.01|
+tr.asset_management|TREASURY|Public Asset Management|1|1200|MAINTENANCE=-0.15|
+tr.progressive_tax|TREASURY|Progressive Taxation|1|800|TAX_RATE=0.03;INEQUALITY=-0.02|
+tr.industrial_fund|TREASURY|Strategic Industrial Development Fund|2|3000|FACTORY_OUTPUT=0.05|FACTORY:0.6
+tr.welfare_fund|TREASURY|Public Welfare Fund|1|2500|POVERTY=-0.04;SATISFACTION=0.02|
+tr.audit|TREASURY|Government Financial Audit System|1|1500|CORRUPTION=-0.04|
+
+# --- Civil Affairs ---
+cv.social_welfare|CIVIL_AFFAIRS|Universal Social Welfare|1|3000|POVERTY=-0.05;SATISFACTION=0.02;BIRTHS=0.05|
+cv.fair_employment|CIVIL_AFFAIRS|Fair Employment Policy|1|1500|INEQUALITY=-0.02;PRODUCTIVITY=0.01|
+cv.community_development|CIVIL_AFFAIRS|Socialist Community Development|1|1600|SATISFACTION=0.03;SAFETY=0.02|
+cv.public_education|CIVIL_AFFAIRS|Public Education Program|1|2200|EDUCATION=0.08|SCHOOL:0.6
+cv.healthcare|CIVIL_AFFAIRS|Healthcare and Quality of Life Program|1|2600|HEALTH=0.06|HOSPITAL:0.6
+cv.digital_registry|CIVIL_AFFAIRS|Digital Citizen Registration|2|1500|CORRUPTION=-0.01;PRODUCTIVITY=0.01;TAX_RATE=0.01|
+cv.inequality_reduction|CIVIL_AFFAIRS|Inequality Reduction Program|2|2200|INEQUALITY=-0.04;POVERTY=-0.02|
+
+# --- Agriculture ---
+ag.cooperatives|AGRICULTURE|Agricultural Cooperatives|1|1800|FARM_YIELD=0.06|COOP_FARM:0.6
+ag.modern_agriculture|AGRICULTURE|Modern Agricultural Development|2|2400|FARM_YIELD=0.10|GREENHOUSE:0.6
+ag.food_security|AGRICULTURE|Metropolitan Food Security|1|1500||GRAIN_STORE:0.7
+ag.seed_research|AGRICULTURE|Seed Research Program|2|2000|FARM_YIELD=0.08|
+ag.support|AGRICULTURE|Agricultural Support Program|1|1500|FARM_YIELD=0.04;SATISFACTION=0.005|
+ag.urban_agriculture|AGRICULTURE|Urban Agriculture|2|1500|FARM_YIELD=0.03;POLLUTION=-0.01|GREENHOUSE:0.4
+ag.sustainable|AGRICULTURE|Sustainable Agricultural Resource Management|3|1800|FARM_YIELD=0.03;POLLUTION=-0.02|
+
+# --- Foreign Affairs ---
+fa.diplomatic_cooperation|FOREIGN_AFFAIRS|Metropolitan Diplomatic Cooperation|1|1500|TRADE=0.04|
+fa.economic_cooperation|FOREIGN_AFFAIRS|International Economic Cooperation|2|2000|TRADE=0.08|
+fa.south_south|FOREIGN_AFFAIRS|South-South Cooperation|1|1200|TRADE=0.04|
+fa.multilateral|FOREIGN_AFFAIRS|Multilateral Diplomacy|2|1500|TRADE=0.03;RESILIENCE=0.02|
+fa.academic_exchange|FOREIGN_AFFAIRS|Academic Exchange|2|1500|EDUCATION=0.03;PRODUCTIVITY=0.01|
+fa.economic_diplomacy|FOREIGN_AFFAIRS|Economic Diplomacy|2|1800|TRADE=0.06|
+fa.peaceful_coexistence|FOREIGN_AFFAIRS|Peaceful Coexistence|1|1000|TRADE=0.02;SAFETY=0.01|
+
+# --- Security ---
+sc.defense|SECURITY|Metropolitan Defense Program|1|2200|SAFETY=0.05|POLICE_STATION:0.5
+sc.cybersecurity|SECURITY|Cybersecurity Program|3|2000|CORRUPTION=-0.01;PRODUCTIVITY=0.01;RESILIENCE=0.05|
+sc.intelligence|SECURITY|Intelligence and Threat Assessment|2|1800|SAFETY=0.04|
+sc.disaster_prevention|SECURITY|Disaster Prevention Program|1|2200|RESILIENCE=0.15|DISASTER_CENTER:0.6
+sc.food_energy_security|SECURITY|Food and Energy Security|2|2000|RESILIENCE=0.05;ENERGY_EFF=0.02|
+sc.personnel|SECURITY|Security Personnel Development|1|1600|SAFETY=0.04|FIRE_STATION:0.5
+sc.civilian_oversight|SECURITY|Civilian Oversight of Security Forces|1|1200|TRUST=0.04;CORRUPTION=-0.01|
+
+# --- Commerce ---
+cm.state_enterprises|COMMERCE|Strategic State-Owned Enterprises|1|2400|FACTORY_OUTPUT=0.06|FACTORY:0.6
+cm.socialist_market|COMMERCE|Socialist Market Economy|2|1800|PRODUCTIVITY=0.04;TAX_RATE=0.02;INEQUALITY=0.01|MARKET:0.5
+cm.local_industry|COMMERCE|Local Industrial Development|1|1800|FACTORY_OUTPUT=0.03|MARKET:0.6
+cm.anti_monopoly|COMMERCE|Anti-Monopoly Policy|2|1200|INEQUALITY=-0.02;CORRUPTION=-0.01|
+cm.sme_support|COMMERCE|Small and Medium Enterprise Support|2|1600|PRODUCTIVITY=0.03|MARKET:0.5
+cm.international_trade|COMMERCE|International Trade|2|1800|TRADE=0.07|
+cm.price_regulation|COMMERCE|Essential Goods Price Regulation|1|2000|INFLATION=0.005;SATISFACTION=0.01;PRODUCTIVITY=-0.01|
+
+# --- Resources and Environment ---
+rs.public_resources|RESOURCES_ENVIRONMENT|Public Resource Management|1|1600|WASTE=-0.05|
+rs.green_metropolis|RESOURCES_ENVIRONMENT|Green Metropolitan Development|2|2000|POLLUTION=-0.04|PARK:0.7
+rs.clean_energy|RESOURCES_ENVIRONMENT|Clean Energy Program|2|2600|ENERGY_EFF=0.02|SOLAR_PLANT:0.4,WIND_FARM:0.3
+rs.waste_management|RESOURCES_ENVIRONMENT|Integrated Waste Management|1|2000|WASTE=-0.15|RECYCLING_CENTER:0.5
+rs.water_management|RESOURCES_ENVIRONMENT|Sustainable Water Management|1|1800||WATER_PLANT:0.6
+rs.pollution_reduction|RESOURCES_ENVIRONMENT|Urban Pollution Reduction|1|2200|POLLUTION=-0.10|
+rs.circular_economy|RESOURCES_ENVIRONMENT|Circular Economy Program|3|2200|WASTE=-0.20;PRODUCTIVITY=0.02|RECYCLING_CENTER:0.5
+
+# --- Justice ---
+ju.equality|JUSTICE|Equality Before the Law|1|1500|TRUST=0.04;INEQUALITY=-0.01|
+ju.prison_reform|JUSTICE|Prison Reform|1|1500|SAFETY=0.01;TRUST=0.02|
+ju.rehabilitation|JUSTICE|Offender Rehabilitation|2|1800|SAFETY=0.03|REHAB_CENTER:0.6
+ju.legal_aid|JUSTICE|Legal Aid Program|1|1500|TRUST=0.04;POVERTY=-0.01|COURTHOUSE:0.5
+ju.anti_corruption|JUSTICE|Anti-Corruption Policy|1|2000|CORRUPTION=-0.06|
+ju.digital_courts|JUSTICE|Digital Court System|3|1800|TRUST=0.03;PRODUCTIVITY=0.01|
+ju.prisoner_rights|JUSTICE|Prisoner Rights Protection|1|1000|TRUST=0.02|
